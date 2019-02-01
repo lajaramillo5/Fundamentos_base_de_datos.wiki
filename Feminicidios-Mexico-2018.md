@@ -25,18 +25,22 @@ De la  cual hemos tenido resultado 12 tablas las cuales ya tienen su relación ,
 Hemos utilizado datamodeler que es una extencion de oracle para poder realizar el ingreso de nuestras tablas , posteriormente con ello obtener nuestro modelado y generacion de nuestro script el cual nos servirá para usarlo en nuestra base de datos.
 Para la creación de los insert hemos utilizado la función de concatenar que es una  de las muchas funciones con la cuales cuenta Excel que es donde tenemos nuestras 12 tablas relacionadas.
 Una vez hecho esto podemos realizar diferente tipos de consultas que contenga nuestra base como veremos en los resultados.
-
-### Neo4j
+### Base de datos NoSql
+#### Neo4j
 Para elaborar bases de datos NoSQL hemos trabajado en Neo4j que es una base de datos orientada a grafos. Para la inserción de datos en Neo4j hemos tomado datos de la tabla general Feminicidios México, ya que aquí los datos ingresados no deben estar relacionados.
 Para subir datos en Neo4j con la ayuda de Neo4j/browser se procede a subir la información en formato JSON, con la siguiente estructura:
+
 ![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51003802_2766255900266575_2458458929705779200_n.png?_nc_cat=108&_nc_ht=scontent.fuio13-1.fna&oh=5632d19c7f49d817346a8f763579ca19&oe=5CF7F5EA)
 
 
+#### Mongodb
+Para la elaboración de la base de datos NoSQL  lo hemos hecho de dos maneras para la subida de archivos .
+Por medio de la herramienta Compass que 
 ## Resultados
  ### Neo4j![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/50981744_389427518477850_3327634330435452928_n.png?_nc_cat=107&_nc_ht=scontent.fuio13-1.fna&oh=a3e72c0f1240d1163a75fd1dbd6545ec&oe=5CF2B530)
 
 ## Conclusión
-Para finalizar, la poblacion del Ecuador es muy diversa e independiente de las provincias, pueden ser atractivos turisticos de gran potencial pero aun asi no es razon para ser más o menos poblada.
+
 
 
 ## Bibliografía
@@ -53,9 +57,5 @@ Para finalizar, la poblacion del Ecuador es muy diversa e independiente de las p
    *  https://www.youtube.com/watch?v=c8n6JsQuX2A
    *  https://www.youtube.com/watch?v=6Fv8srTgrsU
 
-
-## Anexos
-   * Imagenés(png):
-https://github.com/programacion-taw-utpl-001/trabajo-final-primer-bimestre-final-012/tree/master/Anexos
  
 
