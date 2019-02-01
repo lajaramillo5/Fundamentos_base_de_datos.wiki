@@ -18,10 +18,13 @@ Neo4j es un software libre de Base de datos orientada a grafos, implementado en 
 
 Neo4j fue desarrollado por Neo Technology, una startup sueca con base en Malmö y San Francisco Bay Area en Estados Unidos. El Consejo de administración de Neo Technology consta de: Magnus Christerson (Vicepresidente de Intentional Software Corp.), Nikolaj Nyholm (CEO de Rosa polar), Sami Ahvenniemi (socio de Conor Venture Partners) y Johan Svensson (CTO de Neo Technology).
 ## Metodología empleada 
-###Base de datos Sql
+### Base de datos Sql
 Para la base de datos Sql hemos utilizado  oracle la cual nos ha resultado un poco facil de usar ya que ya tenemos practica en este tipo de base,
 para ello lo primero que hemos hecho es realizar una normalizacion de nuestra tabla general de Feminicidios Mexico
-La cual nos ha dado como resultado 12 tablas las cuales ya tienen su relación y clave primaria asignada:
+La cual nos ha dado como resultado 12 tablas las cuales ya tienen su relación y clave primaria asignada,
+hemos utilizado datamodeler que es una extencion de oracle para poder realizar el ingreso de nuestras tablas , posteriormente con ello obtener nuestro modelo.
+Para la creacion de los insert hemos utilizado la función de concatenar que es una  de las muchas funciónes con la cual cuenta Excel.
+Una vez hecho esto podemos realizar diferente tipos de consultas que contenga nuestra base como veremos en los resultados
 
 
 ## Resultados
