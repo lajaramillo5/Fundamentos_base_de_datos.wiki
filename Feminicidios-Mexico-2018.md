@@ -37,6 +37,10 @@ Para la utilización de Compass lo primero que debemos hacer es iniciar  el serv
 
 El cual nos inializa nuestro servido ,posteriormente procedemos iniciar Compass
 
+![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51311688_374203596463676_6490151215861596160_n.png?_nc_cat=109&_nc_ht=scontent.fuio13-1.fna&oh=8af05ef3870250e3ebb43995e2a4256e&oe=5CBCAD3C)
+
+Utilizaremos el Hostname y Port que nos viene por defecto ,nos conectamos de ahi accedemos a nuestra base de datos que ya deberíamos tener creada.
+
 ## Resultados
  ### Neo4j![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/50981744_389427518477850_3327634330435452928_n.png?_nc_cat=107&_nc_ht=scontent.fuio13-1.fna&oh=a3e72c0f1240d1163a75fd1dbd6545ec&oe=5CF2B530)
 
