@@ -35,7 +35,13 @@ Para subir datos en Neo4j con la ayuda de Neo4j/browser se procede a subir la in
 
 #### Mongodb
 Para la elaboración de la base de datos NoSQL  lo hemos hecho de dos maneras para la subida de archivos .
-Por medio de la herramienta Compass que 
+Por medio de la herramienta Compass y por medio de consola.
+Para la utilización de Compass lo primero que debemos hacer es iniciar  el servidor de mongo de la siguiente manera.
+
+`C:\Users\lenovo>mongod`
+
+El cual nos inializa nuestro servido ,posteriormente procedemos iniciar Compass
+
 ## Resultados
  ### Neo4j![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/50981744_389427518477850_3327634330435452928_n.png?_nc_cat=107&_nc_ht=scontent.fuio13-1.fna&oh=a3e72c0f1240d1163a75fd1dbd6545ec&oe=5CF2B530)
 
