@@ -33,9 +33,7 @@ Para subir datos en Neo4j con la ayuda de Neo4j/browser se procede a subir la in
 
 
 ## Resultados
- * Los datos usados en este proyecto son realizados con datos desactualizados ya que son del año 2010
- * Las provincias de mayor población son Pichincha y Guayaquil
- * Las provincias de menor población son Galápagos y Zamora Chinchipe
+ ### Neo4j![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/50981744_389427518477850_3327634330435452928_n.png?_nc_cat=107&_nc_ht=scontent.fuio13-1.fna&oh=a3e72c0f1240d1163a75fd1dbd6545ec&oe=5CF2B530)
 
 ## Conclusión
 Para finalizar, la poblacion del Ecuador es muy diversa e independiente de las provincias, pueden ser atractivos turisticos de gran potencial pero aun asi no es razon para ser más o menos poblada.
