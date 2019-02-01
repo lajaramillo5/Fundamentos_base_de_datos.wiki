@@ -26,6 +26,11 @@ Hemos utilizado datamodeler que es una extencion de oracle para poder realizar e
 Para la creación de los insert hemos utilizado la función de concatenar que es una  de las muchas funciones con la cuales cuenta Excel que es donde tenemos nuestras 12 tablas relacionadas.
 Una vez hecho esto podemos realizar diferente tipos de consultas que contenga nuestra base como veremos en los resultados.
 
+### Neo4j
+Para elaborar bases de datos NoSQL hemos trabajado en Neo4j que es una base de datos orientada a grafos. Para la inserción de datos en Neo4j hemos tomado datos de la tabla general Feminicidios México, ya que aquí los datos ingresados no deben estar relacionados.
+Para subir datos en Neo4j con la ayuda de Neo4j/browser se procede a subir la información en formato JSON, con la siguiente estructura:
+![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51003802_2766255900266575_2458458929705779200_n.png?_nc_cat=108&_nc_ht=scontent.fuio13-1.fna&oh=5632d19c7f49d817346a8f763579ca19&oe=5CF7F5EA)
+
 
 ## Resultados
  * Los datos usados en este proyecto son realizados con datos desactualizados ya que son del año 2010
