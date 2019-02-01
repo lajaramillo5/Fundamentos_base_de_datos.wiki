@@ -20,11 +20,11 @@ Neo4j fue desarrollado por Neo Technology, una startup sueca con base en Malmö 
 ## Metodología empleada 
 ### Base de datos Sql
 Para la base de datos Sql hemos utilizado  oracle la cual nos ha resultado un poco facil de usar ya que ya tenemos practica en este tipo de base,
-para ello lo primero que hemos hecho es realizar una normalizacion de nuestra tabla general de Feminicidios Mexico
-La cual nos ha dado como resultado 12 tablas las cuales ya tienen su relación y clave primaria asignada,
-hemos utilizado datamodeler que es una extencion de oracle para poder realizar el ingreso de nuestras tablas , posteriormente con ello obtener nuestro modelo.
-Para la creacion de los insert hemos utilizado la función de concatenar que es una  de las muchas funciónes con la cual cuenta Excel.
-Una vez hecho esto podemos realizar diferente tipos de consultas que contenga nuestra base como veremos en los resultados
+para ello lo primero que hemos hecho es realizar una normalizacion de nuestra tabla general de Feminicidios Mexico.
+De la  cual hemos tenido resultado 12 tablas las cuales ya tienen su relación ,clave primaria asignada y claves foráneas.
+Hemos utilizado datamodeler que es una extencion de oracle para poder realizar el ingreso de nuestras tablas , posteriormente con ello obtener nuestro modelado y generacion de nuestro script el cual nos servirá para usarlo en nuestra base de datos.
+Para la creación de los insert hemos utilizado la función de concatenar que es una  de las muchas funciones con la cuales cuenta Excel que es donde tenemos nuestras 12 tablas relacionadas.
+Una vez hecho esto podemos realizar diferente tipos de consultas que contenga nuestra base como veremos en los resultados.
 
 
 ## Resultados
