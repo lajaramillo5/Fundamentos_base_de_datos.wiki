@@ -17,7 +17,13 @@ Neo4j es un software libre de Base de datos orientada a grafos,
 Para la base de datos Sql hemos utilizado  oracle la cual nos ha resultado un poco facil de usar ya que ya tenemos practica en este tipo de base,
 para ello lo primero que hemos hecho es realizar una normalizacion de nuestra tabla general de Feminicidios Mexico.
 De la  cual hemos tenido resultado 12 tablas las cuales ya tienen su relación ,clave primaria asignada y claves foráneas.
-Hemos utilizado datamodeler que es una extencion de oracle para poder realizar el ingreso de nuestras tablas , posteriormente con ello obtener nuestro modelado y generacion de nuestro script el cual nos servirá para usarlo en nuestra base de datos.
+Hemos utilizado datamodeler que es una extencion de oracle para poder realizar el ingreso de nuestras tablas , posteriormente con ello obtener nuestro modelado
+[modelado](https://github.com/lajaramillo5/Fundamentos_base_de_datos/blob/master/moodelorelaicional.dmd)
+
+ y generacion de nuestro script el cual nos servirá para usarlo en nuestra base de datos.
+
+[script sql](https://github.com/lajaramillo5/Fundamentos_base_de_datos/blob/master/feminicidio.sql)
+
 Para la creación de los insert hemos utilizado la función de concatenar que es una  de las muchas funciones con la cuales cuenta Excel que es donde tenemos nuestras 12 tablas relacionadas.
 Una vez hecho esto podemos realizar diferente tipos de consultas que contenga nuestra base como veremos en los resultados.
 ### Base de datos NoSql
@@ -25,7 +31,7 @@ Una vez hecho esto podemos realizar diferente tipos de consultas que contenga nu
 Para elaborar bases de datos NoSQL hemos trabajado en Neo4j que es una base de datos orientada a grafos. Para la inserción de datos en Neo4j hemos tomado datos de la tabla general Feminicidios México, ya que aquí los datos ingresados no deben estar relacionados.
 Para subir datos en Neo4j con la ayuda de Neo4j/browser se procede a subir la información en formato JSON, con la siguiente estructura:
 
-![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51003802_2766255900266575_2458458929705779200_n.png?_nc_cat=108&_nc_ht=scontent.fuio13-1.fna&oh=5632d19c7f49d817346a8f763579ca19&oe=5CF7F5EA)
+[neo4j.json](https://github.com/lajaramillo5/Fundamentos_base_de_datos/blob/master/feminicidios_Neo4j.json)
 
 
 #### Mongodb
@@ -69,7 +75,7 @@ una vez estemos dentro de nuestro servidor pondremos el siguiente comando para s
 
 Nuestro archivo.json debera tener el siguiente formato para que funcione correctamente
 
-[formato.json](https://github.com/lajaramillo5/Fundamentos_base_de_datos/blob/master/feminicidios_modgodb.json)
+[Mongodb.json](https://github.com/lajaramillo5/Fundamentos_base_de_datos/blob/master/feminicidios_modgodb.json)
 
 una vez ejecutado obtendremos el siguiente resultado
 
