@@ -39,12 +39,66 @@ El cual nos inializa nuestro servido ,posteriormente procedemos iniciar Compass
 
 ![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51311688_374203596463676_6490151215861596160_n.png?_nc_cat=109&_nc_ht=scontent.fuio13-1.fna&oh=8af05ef3870250e3ebb43995e2a4256e&oe=5CBCAD3C)
 
-Utilizaremos el Hostname y Port que nos viene por defecto ,nos conectamos de ahi accedemos a nuestra base de datos que ya deberíamos tener creada.
+Utilizaremos el Hostname y Port que nos viene por defecto ,nos conectamos de ahí accedemos a nuestra base de datos que ya deberíamos tener creada.
+Una vez ahí podemos crear nuestra colección la cual obtendrá nuestros documentos.
+La creación del esquema es muy sencilla y se crea un id por defecto como veremos a continuación.
+![Esquema_De_Compass](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/51214145_355531355285338_1615332578640789504_n.png?_nc_cat=101&_nc_ht=scontent.floh1-1.fna&oh=b38fecb9ff36a3cfd82072b2af82c04a&oe=5CEB3E4D)
+
+A lado derecho podremos escoger entre los diferentes tipos de datos que nos brindan.
+
+![Tipos_De_Datos](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/50803445_598402503922063_1608712522209165312_n.png?_nc_cat=106&_nc_ht=scontent.floh1-1.fna&oh=39a05bf9b6aafc1ca3b2217bfd87a3d2&oe=5CEFC4EC)
+
+y se nos presentaría asi una vez ingresados los datos.
+* En lista
+![](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/51212042_322073951983706_3405383129802735616_n.png?_nc_cat=103&_nc_ht=scontent.floh1-1.fna&oh=3624343d639dc4db8f05d349f22dea04&oe=5CB78AE6)
+
+* En tablas
+![](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/50916936_1035815589960046_7107114626457796608_n.png?_nc_cat=104&_nc_ht=scontent.floh1-1.fna&oh=722a976ce7e09368e6ce9ea4fbc79c0f&oe=5CF0C926)
+La manera de subir los archivos por consola es de la siguiente manera solamente  podemos subir archivos .Json.
+
+
+`cd C:\Program Files\MongoDB\Server\4.0\bin`
+
+una vez estemos dentro de nuestro servidor pondremos el siguiente comando para subir
+
+`C:\Program Files\MongoDB\Server\4.0\bin>mongoimport.exe --db Feminicidios --collection Mexico2018 C:\Users\lenovo\OneDrive\universidad\fundamentos de  base de datos\Fundamentos_base_de_datos-master\Fundamentos_base_de_datos\feminicidios_Mongodb.json `
+
+* db deberemos poner el nombre de nuestra base de datos
+* collection el nombre de  nuestra colección
+* después la dirección de nuestro archivo .json
+
+Nuestro archivo.json debera tener el siguiente formato para que funcione correctamente
+
+[formato.json](https://github.com/lajaramillo5/Fundamentos_base_de_datos/blob/master/feminicidios_modgodb.json)
+
+una vez ejecutado obtendremos el siguiente resultado
+
+![](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/51393310_352617888663852_3599040310371418112_n.png?_nc_cat=100&_nc_ht=scontent.floh1-1.fna&oh=23aa2768de8d7e88bfd0b4af8352c81c&oe=5CF43623) 
+
+Para buscar información en nuestra base lo podemos hacer de dos maneras
+* seleccionando un dato en nuestro esquema
+ 
+![](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/51223894_376348906476891_1337994450005131264_n.png?_nc_cat=109&_nc_ht=scontent.floh1-1.fna&oh=658aff97a14c83a338c4733a482bcf99&oe=5CB9E8B5)
+
+* escribiendo en nuestro filtro
+![](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/51403745_325378461661407_6504961779221659648_n.png?_nc_cat=106&_nc_ht=scontent.floh1-1.fna&oh=97eeddd69911d95e4a620f018529aabd&oe=5D014678)
+
+También podremos observar las  estadística en cada apartado
+
+![](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/51287917_347887805806204_3493007403308285952_n.png?_nc_cat=102&_nc_ht=scontent.floh1-1.fna&oh=b179eda01d898524290cd7ca82d0bb73&oe=5CBEA6F2)
+
+
+
+
+
 
 ## Resultados
  ### Neo4j![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/50981744_389427518477850_3327634330435452928_n.png?_nc_cat=107&_nc_ht=scontent.fuio13-1.fna&oh=a3e72c0f1240d1163a75fd1dbd6545ec&oe=5CF2B530)
 
 ## Conclusión
+* La diferencia entre No Sql y Sql es notable y la diferencia a la hora de trabajar entre ellas es muy diferente.
+* El uso de Neoa4j se nos hizo mas interesante ya que su representación de grafos es mas llamativa.
+* El uso de Mongodb fue mas fácil de usar ya que al trabajar primero en Neo4j comprendimos mejor su funcionamiento.
 
 
 
