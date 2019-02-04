@@ -43,8 +43,9 @@ Mediante los Node Labels, las etiquetas que se generan nos permite visualizar lo
 
 Con todas las etiquetas de Node Labels tendremos el mismo resultado que se muestra anteriormente.
 
-Mientras las relationship Types, son las relaciones las cuales nos permite visualizar los resultados siguientes:
-*Relación-Agresor:
+* Mientras las relationship Types, son las relaciones las cuales nos permite visualizar los resultados siguientes:
+
+* Relación-Agresor:
 ![](https://scontent.fgye7-1.fna.fbcdn.net/v/t1.15752-9/51345917_2394823673861018_4748230635154309120_n.png?_nc_cat=107&_nc_ht=scontent.fgye7-1.fna&oh=93b0bc0d78d04c21e1179f8fd02a25e9&oe=5CEC2F1C)
 
 * Relación-Muerte:
