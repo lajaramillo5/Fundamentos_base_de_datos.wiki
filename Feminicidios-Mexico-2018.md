@@ -37,9 +37,10 @@ Para subir datos en Neo4j con la ayuda de Neo4j/browser se procede a subir la in
 # Grafos mediante Neo4j
 Mediante los Node Labels, las etiquetas que se generan nos permite visualizar los resultados siguientes:
 * Etiqueta-Victima:
-https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51174258_2198647750400565_6452946826164174848_n.png?_nc_cat=104&_nc_ht=scontent.fuio13-1.fna&oh=3a731b4c5eca87cc5857ff75291e23b5&oe=5CFE7BF2
+![](https://scontent.fgye7-1.fna.fbcdn.net/v/t1.15752-9/51174258_2198647750400565_6452946826164174848_n.png?_nc_cat=104&_nc_ht=scontent.fgye7-1.fna&oh=ac054e8b57637dc252f34780f5b1fd6e&oe=5CFE7BF2)
+
 * Etiqueta-Noticia: 
-![](https://scontent.fgye7-1.fna.fbcdn.net/v/t1.15752-9/51031507_561903070956236_6634377957123031040_n.png?_nc_cat=101&_nc_ht=scontent.fgye7-1.fna&oh=2012f079fb3021852325d30c8fac84ca&oe=5CF51931)
+![](https://scontent.fgye7-1.fna.fbcdn.net/v/t1.15752-9/51249704_551894128657658_5251767000299995136_n.png?_nc_cat=104&_nc_ht=scontent.fgye7-1.fna&oh=32c24e14fffcb7e53b225b6eb248d864&oe=5CE5A059)
 
 Con todas las etiquetas de Node Labels tendremos el mismo resultado que se muestra anteriormente.
 
