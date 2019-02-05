@@ -48,10 +48,10 @@ Con todas las etiquetas de Node Labels tendremos el mismo resultado que se muest
 Mientras las relationship Types, son las relaciones las cuales nos permite visualizar los resultados siguientes:
 
 * Relación-Victima-Agresor:
-![](https://scontent.fgye7-1.fna.fbcdn.net/v/t1.15752-9/51345917_2394823673861018_4748230635154309120_n.png?_nc_cat=107&_nc_ht=scontent.fgye7-1.fna&oh=93b0bc0d78d04c21e1179f8fd02a25e9&oe=5CEC2F1C)
+![](https://scontent.fgye7-1.fna.fbcdn.net/v/t1.15752-9/51648877_782045898840732_8837196602260062208_n.png?_nc_cat=103&_nc_ht=scontent.fgye7-1.fna&oh=59a5cad890a7eb3164c56b88d4e81867&oe=5CB6EE87)
 
 * Relación-Victima-Año:
-![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51439060_398908847527379_2891400811487690752_n.png?_nc_cat=105&_nc_ht=scontent.fuio13-1.fna&oh=16a71b3d19c1db3101f846934b37080c&oe=5CBCAB3E)
+![](https://scontent.fgye7-1.fna.fbcdn.net/v/t1.15752-9/51439060_398908847527379_2891400811487690752_n.png?_nc_cat=105&_nc_ht=scontent.fgye7-1.fna&oh=e3e89829bf958719e2249d6df6efefb3&oe=5CBCAB3E)
 
 Con todas las etiquetas de relationship Types tendremos el mismo resultado que se muestra anteriormente.
 
