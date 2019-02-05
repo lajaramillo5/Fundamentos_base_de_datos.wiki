@@ -120,7 +120,7 @@ También podremos observar las  estadística en cada apartado
 ## Resultados
  ### Neo4j
 Resultado de todos los datos ingresados con sus respectivas relaciones:
-![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/50981744_389427518477850_3327634330435452928_n.png?_nc_cat=107&_nc_ht=scontent.fuio13-1.fna&oh=a3e72c0f1240d1163a75fd1dbd6545ec&oe=5CF2B530)
+![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/50117230_2515368431837561_4179026041118916608_n.png?_nc_cat=106&_nc_ht=scontent.fuio13-1.fna&oh=7b0083f90c65e5b9172a0111fb1ab9f7&oe=5CFB3C8D)
 
 ## Conclusión
 * La diferencia entre No Sql y Sql es notable y la diferencia a la hora de trabajar entre ellas es muy diferente.
