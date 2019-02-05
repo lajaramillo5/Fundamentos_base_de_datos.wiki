@@ -36,20 +36,20 @@ Para subir datos en Neo4j con la ayuda de Neo4j/browser se procede a subir la in
 
 # Grafos mediante Neo4j
 Mediante los Node Labels, las etiquetas que se generan nos permite visualizar los resultados siguientes:
-* Etiqueta-Agresor:
-![](https://scontent.fgye7-1.fna.fbcdn.net/v/t1.15752-9/51051952_1122171291289040_981109674461888512_n.png?_nc_cat=111&_nc_ht=scontent.fgye7-1.fna&oh=4af3ba44331f383026669317f146b00a&oe=5CF2B02A)
-* Etiqueta-Sentencia: 
+* Etiqueta-Victima:
+https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51174258_2198647750400565_6452946826164174848_n.png?_nc_cat=104&_nc_ht=scontent.fuio13-1.fna&oh=3a731b4c5eca87cc5857ff75291e23b5&oe=5CFE7BF2
+* Etiqueta-Noticia: 
 ![](https://scontent.fgye7-1.fna.fbcdn.net/v/t1.15752-9/51031507_561903070956236_6634377957123031040_n.png?_nc_cat=101&_nc_ht=scontent.fgye7-1.fna&oh=2012f079fb3021852325d30c8fac84ca&oe=5CF51931)
 
 Con todas las etiquetas de Node Labels tendremos el mismo resultado que se muestra anteriormente.
 
 * Mientras las relationship Types, son las relaciones las cuales nos permite visualizar los resultados siguientes:
 
-* Relación-Agresor:
+* Relación-Victima-Agresor:
 ![](https://scontent.fgye7-1.fna.fbcdn.net/v/t1.15752-9/51345917_2394823673861018_4748230635154309120_n.png?_nc_cat=107&_nc_ht=scontent.fgye7-1.fna&oh=93b0bc0d78d04c21e1179f8fd02a25e9&oe=5CEC2F1C)
 
-* Relación-Muerte:
-![](https://scontent.fgye7-1.fna.fbcdn.net/v/t1.15752-9/51441792_382385322564648_302398193360961536_n.png?_nc_cat=100&_nc_ht=scontent.fgye7-1.fna&oh=c3d51a216141f5a123c178ca8311ab81&oe=5CB50AD6)
+* Relación-Victima-Año:
+![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51439060_398908847527379_2891400811487690752_n.png?_nc_cat=105&_nc_ht=scontent.fuio13-1.fna&oh=16a71b3d19c1db3101f846934b37080c&oe=5CBCAB3E)
 
 Con todas las etiquetas de relationship Types tendremos el mismo resultado que se muestra anteriormente.
 
