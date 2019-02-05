@@ -57,6 +57,7 @@ Mientras las relationship Types, son las relaciones las cuales nos permite visua
 
 
 * Relación-Victima-Año:
+
 ![](https://scontent.fgye7-1.fna.fbcdn.net/v/t1.15752-9/51439060_398908847527379_2891400811487690752_n.png?_nc_cat=105&_nc_ht=scontent.fgye7-1.fna&oh=e3e89829bf958719e2249d6df6efefb3&oe=5CBCAB3E)
 
 Con todas las etiquetas de relationship Types tendremos el mismo resultado que se muestra anteriormente.
